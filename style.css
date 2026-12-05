@@ -40,6 +40,16 @@ h1 { margin: 0 0 1.5rem; max-width: 24ch; font: 700 clamp(2rem, 4.7vw, 3.45rem)/
   width: 216%;
   height: auto;
 }
+/* Frame the left character from the 640 × 395 illustration. */
+.portrait img[src="portraits/tasmin-6fb4cf1bd49f0409cf3b.png"] {
+  position: absolute;
+  top: -18.85%;
+  left: 50%;
+  width: auto;
+  height: 120.06%;
+  transform: translateX(-29.61%);
+  clip-path: inset(15.70% 51.56% 1.01% 10.78%);
+}
 .placeholder { background-color: #e9e0eb; background-image: radial-gradient(ellipse at center, #f9f2e9, transparent 65%); }
 .placeholder-mark { color: #715478; font-size: 2.2rem; }
 .ghost-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
