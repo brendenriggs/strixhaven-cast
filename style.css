@@ -54,6 +54,13 @@ h1 { margin: 0 0 1.5rem; max-width: 24ch; font: 700 clamp(2rem, 4.7vw, 3.45rem)/
 .placeholder-mark { color: #715478; font-size: 2.2rem; }
 .ghost-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
 .ghost-cards .placeholder { aspect-ratio: auto; min-height: 3.5rem; }
+.ghost-access { max-width: 26rem; padding: 1rem; border: 1px solid var(--line); border-radius: .5rem; background: #fffcf7; }
+.ghost-access label { display: block; margin-bottom: .35rem; font-weight: 650; }
+.ghost-access input, .ghost-access button { padding: .55rem .7rem; font: inherit; border: 1px solid var(--wine); border-radius: .35rem; }
+.ghost-access input { width: 100%; }
+.ghost-access button { margin-top: .65rem; background: var(--wine); color: #fff; cursor: pointer; }
+.ghost-access [role="status"] { margin: .65rem 0 0; color: #8c2633; }
+.ghost-access [role="status"]:empty { margin: 0; }
 .card-content { padding: .95rem 1rem 1rem; }
 .card h2 { margin: 0 0 .42rem; font: 700 1.24rem/1.2 Georgia, serif; }
 .card p { margin: .35rem 0 0; font-size: .96rem; }

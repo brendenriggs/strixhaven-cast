@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lasseigne’s Ghosts · Strixhaven Cast</title>
   <link rel="stylesheet" href="./style.css">
+  <meta name="robots" content="noindex">
+  <script src="./ghost-access.js" defer></script>
 </head>
 <body>
   <header class="masthead">
@@ -17,43 +19,13 @@
   </header>
   <main class="shell">
     <h1>Lasseigne’s Ghosts</h1>
-    <ul class="cards ghost-cards" role="list"><li class="card">
-    <div class="portrait placeholder"><span class="placeholder-mark" aria-hidden="true">✦</span></div>
-    <div class="card-content">
-      <h2>Ethel Ponish</h2>
-      <p>The village midwife. Knows her herbs and will tell Lasseigne when he’s wrong.</p>
-    </div>
-  </li><li class="card">
-    <div class="portrait placeholder"><span class="placeholder-mark" aria-hidden="true">✦</span></div>
-    <div class="card-content">
-      <h2>Alfalfa</h2>
-      <p>A curious boy who notices the little things everyone else misses. Always has another ‘why?’</p>
-    </div>
-  </li><li class="card">
-    <div class="portrait placeholder"><span class="placeholder-mark" aria-hidden="true">✦</span></div>
-    <div class="card-content">
-      <h2>Pheobus</h2>
-      <p>A bard who finds a story in every painting, song, or old piece of furniture.</p>
-    </div>
-  </li><li class="card">
-    <div class="portrait placeholder"><span class="placeholder-mark" aria-hidden="true">✦</span></div>
-    <div class="card-content">
-      <h2>Moss</h2>
-      <p>An old hunter with a pipe. Reads the weather and the woods, and takes his time saying what he sees.</p>
-    </div>
-  </li><li class="card">
-    <div class="portrait placeholder"><span class="placeholder-mark" aria-hidden="true">✦</span></div>
-    <div class="card-content">
-      <h2>Jupitor</h2>
-      <p>A romantic who always wants to hear more of someone’s story and nudges Lasseigne to ask.</p>
-    </div>
-  </li><li class="card">
-    <div class="portrait placeholder"><span class="placeholder-mark" aria-hidden="true">✦</span></div>
-    <div class="card-content">
-      <h2>Nameless</h2>
-      <p>A tall, cloaked figure who never speaks.</p>
-    </div>
-  </li></ul>
+    <form id="ghost-access" class="ghost-access" method="post">
+      <label for="ghost-password">Password</label>
+      <input id="ghost-password" type="password" autocomplete="off" required>
+      <button type="submit">Unlock</button>
+      <p id="ghost-access-status" role="status"></p>
+    </form>
+    <script id="ghost-data" type="application/json">{"salt":"U3RyaXhoYXZlbiBHaG9zdHMgdjE=","iterations":210000,"iv":"3XfuRrC7U1G1+Yvi","data":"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"}</script>
   </main>
 </body>
 </html>
