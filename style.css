@@ -36,6 +36,8 @@ h1 { margin: 0 0 1.5rem; max-width: 24ch; font: 700 clamp(2rem, 4.7vw, 3.45rem)/
 .portrait img { display: block; width: 100%; height: 100%; object-fit: contain; min-height: 0; }
 .placeholder { background-color: #e9e0eb; background-image: radial-gradient(ellipse at center, #f9f2e9, transparent 65%); }
 .placeholder-mark { color: #715478; font-size: 2.2rem; }
+.ghost-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+.ghost-cards .placeholder { aspect-ratio: auto; min-height: 3.5rem; }
 .card-content { padding: .95rem 1rem 1rem; }
 .card h2 { margin: 0 0 .42rem; font: 700 1.24rem/1.2 Georgia, serif; }
 .card p { margin: .35rem 0 0; font-size: .96rem; }
@@ -49,7 +51,7 @@ details li span { display: block; color: var(--muted); font-weight: 650; font-si
 @media (max-width: 35rem) {
   .masthead-inner { padding-block: .9rem; }
   .shell { width: calc(100% - 2rem); }
-  nav a { padding-inline: .7rem; }
+  nav a { padding-inline: .55rem; font-size: .875rem; }
 }
 
 @media (min-width: 22.5rem) and (max-width: 35rem) {
